@@ -3,10 +3,10 @@
 A clean, backend-only Python workflow engine using FastAPI. This system allows defining nodes, edges, and shared state to execute agentic workflows.
 
 ## Implemented Workflow
-[cite_start]I chose **Option A: Code Review Mini-Agent**[cite: 45].
+I chose **Option A: Code Review Mini-Agent**.
 - **Nodes:** Extracts functions, detects issues, and auto-fixes code.
-- [cite_start]**Looping:** If issues are found, it loops between detection and suggestion until the code passes the quality gate[cite: 50].
-- [cite_start]**State:** Maintains a shared dictionary containing the code, issues list, and fix attempts[cite: 17].
+- **Looping:** If issues are found, it loops between detection and suggestion until the code passes the quality gate.
+- **State:** Maintains a shared dictionary containing the code, issues list, and fix attempts.
 
 ## How to Run
 
